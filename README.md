@@ -18,6 +18,16 @@
 
 ![UZUM 运营 BI：品类销售与指标展示](https://raw.githubusercontent.com/UZUMMP1/uzum-operations-bi/main/assets/demos/01-category-performance.gif)
 
+### 02. [从“商品评论”到“国家形象”：俄罗斯互联网中“中国制造”话语研究](https://github.com/UZUMMP1/china-made-russian-discourse)
+
+以 2018—2025 年俄罗斯互联网中的用户评论、媒体文本与中国官方俄语文本为对象，研究具体商品体验如何经由比较、评价、讽刺、辩护与刻板印象修正，进入“中国制造”与中国国家形象的话语建构。
+
+- 构建多来源、可追溯语料：617 条清洗后的用户评论中，74 条具有中国指涉，63 条进入严格核心语料。
+- 采用“AI 初筛 + 人工抽样核验 + 错误样本回灌”的可解释工作流；研究结论以俄语原文和语境复核为准。
+- 公开版本仅提供研究设计、脱敏流程截图与聚合统计，不公开完整语料、原始评论表、账号信息或可反向定位信息。
+
+[查看研究项目](https://github.com/UZUMMP1/china-made-russian-discourse) · [阅读方法说明](https://github.com/UZUMMP1/china-made-russian-discourse/blob/main/docs/methodology-zh.md)
+
 ## 能力关键词
 
 `电商运营` · `商业分析` · `BI Dashboard` · `指标体系设计` · `库存与补货分析` · `数据质量管理` · `AI Agent 工作流`
