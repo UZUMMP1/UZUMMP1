@@ -1,32 +1,34 @@
-# Hi, I'm Jiayi Liang 👋
+# 梁家祎 · 项目作品集
 
-Master's student in Russian Linguistics with hands-on experience in international e-commerce operations, Russian-speaking market research, data analysis, and AI-enabled workflow optimization.
+硕士研究生｜国际电商运营与数据分析｜俄语市场研究｜AI 驱动的业务流程优化
 
-## What I Focus On
+我关注如何把一线运营问题转化为可验证的数据口径、可使用的产品流程和可执行的运营动作。
 
-- International and overseas operations
-- E-commerce operations and business analysis
-- AI agents and workflow automation
-- Russian-speaking market research and localization
+## 作品集项目
 
-## Featured Projects
+### 01. [UZUM 运营 BI：从手工报表到经营决策系统](https://github.com/UZUMMP1/uzum-operations-bi)
 
-### [UZUM Operations BI Dashboard](https://github.com/UZUMMP1/uzum-operations-bi)
+面向电商运营场景搭建的数据产品，将销售、库存、流量、取消/退货与供货数据整合为一个可复核的经营驾驶舱。
 
-An operational BI dashboard that integrates sales, inventory, traffic, conversion, returns, and cancellation data. It reduced daily data-processing time from more than four hours to around 30 minutes.
+- 将日常多文件清洗、VLOOKUP、PSI 更新和盘点核对流程，从约 4 小时以上压缩至约 30 分钟。
+- 覆盖经营总览、销售趋势、取消/退货、库存 PSI、库存盘点、数据质量、运营 Agent 与日报/周报。
+- 将 AI 用作开发与自动化工具；业务问题定义、指标口径、规则设计、结果校验和产品取舍由我负责。
 
-### [UZUM AI Operations Agent](https://github.com/UZUMMP1/uzum-ai-operations-agent)
+[查看项目主页](https://github.com/UZUMMP1/uzum-operations-bi) · [阅读完整项目案例](https://github.com/UZUMMP1/uzum-operations-bi/blob/main/docs/portfolio-case-zh.md)
 
-An AI-assisted operations prototype that turns business data into a structured workflow: anomaly detection, cause diagnosis, action recommendation, and natural-language reporting.
+![UZUM 运营 BI：品类销售与指标展示](https://raw.githubusercontent.com/UZUMMP1/uzum-operations-bi/main/assets/demos/01-category-performance.gif)
 
-## Skills
+## 能力关键词
 
-`Excel` · `Python` · `BI Dashboard` · `Data Analysis` · `AI-assisted Coding` · `Prompt Design`
+`电商运营` · `商业分析` · `BI Dashboard` · `指标体系设计` · `库存与补货分析` · `数据质量管理` · `AI Agent 工作流`
 
-`Russian` · `English` · `Localization` · `Cross-cultural Communication`
+`Python` · `Excel` · `SQL` · `React` · `FastAPI` · `GitHub` · `俄语` · `英语`
 
-## Current Direction
+## 正在补充
 
-I am interested in international operations, strategy operations, AI product operations, user experience, and data-driven business roles.
+作品集将持续增加论文研究项目与其他业务项目。每个项目均会说明问题背景、我的具体职责、方法、产出与复盘，而不只展示最终页面。
 
-> Portfolio note: all public project data and screenshots are anonymized or recreated for demonstration purposes.
+## 数据说明
+
+公开仓库中的数据、截图与动图均为脱敏或虚构的演示内容；不包含真实订单、用户信息、内部链接、账号凭据或生产数据库信息。
+
