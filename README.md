@@ -28,6 +28,16 @@
 
 [查看研究项目](https://github.com/UZUMMP1/china-made-russian-discourse) · [阅读方法说明](https://github.com/UZUMMP1/china-made-russian-discourse/blob/main/docs/methodology-zh.md)
 
+### 03. [“我的课呢？”：研究生选课系统体验优化](https://github.com/UZUMMP1/graduate-course-selection-redesign)
+
+以研究生选课为高频决策场景，通过用户走访、问卷调研、教师访谈、流程梳理与标杆研究，将“选课难”拆分为可设计、可验证的产品问题。
+
+- 覆盖 26 个学院、304 份有效问卷；用证据验证课程容量、信息透明度、流程弹性和国际化支持的优先级。
+- 将校外问卷扩展方案调整为“校内真实用户研究 + 优秀高校产品标杆研究”，让研究直接支撑设计决策。
+- 输出需求预测、课程动态推送、课程详情与发现、容量可视化、可恢复选课流程和多语种支持等机制方案。
+
+[查看项目](https://github.com/UZUMMP1/graduate-course-selection-redesign) · [阅读研究方法与边界](https://github.com/UZUMMP1/graduate-course-selection-redesign/blob/main/docs/research-method-and-boundaries.md)
+
 ## 能力关键词
 
 `电商运营` · `商业分析` · `BI Dashboard` · `指标体系设计` · `库存与补货分析` · `数据质量管理` · `AI Agent 工作流`
