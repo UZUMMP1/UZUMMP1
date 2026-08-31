@@ -1,67 +1,63 @@
-# 梁家祎 / Jiayi Liang
+# Jiayi Liang / 梁家祎
 
-国际化体验运营｜用户研究｜数据驱动的业务优化
+> International Experience Operations · Product Operations · User Research · Data-Driven Operations
 
-我是一名俄语方向硕士研究生，关注海外用户如何体验产品、业务数据为何发生变化，以及如何把这些观察转化为更清晰的产品和运营动作。
+[English](https://github.com/UZUMMP1/UZUMMP1/blob/main/README.md) · [简体中文](https://github.com/UZUMMP1/UZUMMP1/blob/main/README.zh-CN.md)
 
-我有俄罗斯本地学习生活、俄语用户沟通和国际电商运营实践经历：既做过基于 VOC 的服务体验问题定位和本地化流程优化，也在电商场景中结合销售、流量、转化和库存数据支持经营决策。我希望在国际化体验运营、用户研究、产品运营或数据运营岗位中，持续做连接用户、业务与产品的工作。
+## Professional Profile
 
-## 关于我
+Master's student in Russian studies with experience in Russia-based user communication, international e-commerce operations, and data-driven process improvement. I work at the intersection of user feedback, operational data, and product workflows—turning business problems into researchable, measurable, and actionable solutions.
 
-- **跨文化与用户洞察：** 大连理工大学外国语言学及应用语言学（俄语）硕士，专业前 5%；曾获 CSC 中俄政府奖学金，在莫斯科国立师范大学交换近一年。俄语专业八级（良好），英语 CET-6。
-- **国际化体验运营：** 在俄罗斯市场用户体验运营工作中分析 100+ 条维修与配件需求，识别故障、缺件、维修超时与退款等体验断点，推动高频备件前置和服务流程优化；维修周转周期由 14 天缩短至 3 天，缺件退款率降低约 30%。
-- **数据驱动运营：** 在国际电商运营实践中搭建并维护 UV、CVR、SO、GMV、ASP、DOS 等核心指标体系，结合搜索链路、竞品、用户反馈和本地化商品信息分析问题并提出优化方向。
+## Experience & Strengths
 
-## 我关心的问题
+- **Cross-cultural insight:** Master’s student at Dalian University of Technology (top 5%); recipient of the CSC China–Russia Government Scholarship and exchange student at Moscow Pedagogical State University. Russian TEM-8 (Good) and CET-6.
+- **International experience operations:** Analysed 100+ repair and parts requests in the Russian market; identified service breakpoints involving faults, missing parts, repair delays, and refunds. Supported spare-part planning and service-process optimization, reducing repair turnaround from 14 days to 3 days and lowering missing-part refund rates by about 30%.
+- **Product and data operations:** Built and maintained a core metric framework covering UV, CVR, SO, GMV, ASP, and DOS in international e-commerce operations. Combined search funnels, competitor information, user feedback, and localized product information to identify issues and inform operational actions.
 
-我擅长从**用户反馈、业务数据和一线流程**中发现问题，再通过研究、验证和跨团队协作，把问题转化为可以落地的方案：
+## Focus Areas
 
-`国际化用户体验` · `VOC 与服务流程优化` · `海外市场与本地化` · `商业分析` · `数据产品` · `AI 辅助工作流`
+`International User Experience` · `Product Operations` · `VOC & Service Process Optimization` · `Overseas Localization` · `Business Analytics` · `Data Products` · `AI-assisted Workflows`
 
-## 作品集项目
+## Selected Portfolio Projects
 
-### 01. [UZUM 运营 BI：从手工报表到经营决策系统](https://github.com/UZUMMP1/uzum-operations-bi)
+### 01. [UZUM Operations BI: From Manual Reports to an Operations Decision System](https://github.com/UZUMMP1/uzum-operations-bi)
 
-面向电商运营场景搭建的数据产品，将销售、库存、流量、取消/退货与供货数据整合为一个可复核的经营驾驶舱。
+A portfolio-safe data product for e-commerce operations that integrates sales, inventory, traffic, cancellations/returns, and supply data into an auditable operational dashboard.
 
-- 将日常多文件清洗、VLOOKUP、PSI 更新和盘点核对流程，从约 4 小时以上压缩至约 30 分钟。
-- 覆盖经营总览、销售趋势、取消/退货、库存 PSI、库存盘点、数据质量、运营 Agent 与日报/周报。
-- 将 AI 用作开发与自动化工具；业务问题定义、指标口径、规则设计、结果校验和产品取舍由我负责。
+- Reduced daily multi-file cleaning, VLOOKUP, PSI updates, and inventory reconciliation from over four hours to about 30 minutes.
+- Covers an operations overview, sales trends, cancellations/returns, inventory PSI, stocktaking, data quality, an operations agent, and daily/weekly reporting.
+- AI was used as a development and automation tool; I owned business problem definition, metric definitions, rule design, validation, and product decisions.
 
-[查看项目主页](https://github.com/UZUMMP1/uzum-operations-bi) · [阅读完整项目案例](https://github.com/UZUMMP1/uzum-operations-bi/blob/main/docs/portfolio-case-zh.md)
+[Project repository](https://github.com/UZUMMP1/uzum-operations-bi) · [Full case study](https://github.com/UZUMMP1/uzum-operations-bi/blob/main/docs/portfolio-case-zh.md)
 
-![UZUM 运营 BI：品类销售与指标展示](https://raw.githubusercontent.com/UZUMMP1/uzum-operations-bi/main/assets/demos/01-category-performance.gif)
+![UZUM Operations BI category performance demo](https://raw.githubusercontent.com/UZUMMP1/uzum-operations-bi/main/assets/demos/01-category-performance.gif)
 
-### 02. [从“商品评论”到“国家形象”：俄罗斯互联网中“中国制造”话语研究](https://github.com/UZUMMP1/china-made-russian-discourse)
+### 02. [From Product Reviews to National Image: “Made in China” Discourse in the Russian Internet](https://github.com/UZUMMP1/china-made-russian-discourse)
 
-以 2018—2025 年俄罗斯互联网中的用户评论、媒体文本与中国官方俄语文本为对象，研究具体商品体验如何经由比较、评价、讽刺、辩护与刻板印象修正，进入“中国制造”与中国国家形象的话语建构。
+A master’s research project examining how product experiences are transformed into discourse about “Made in China” and China’s national image through comparison, evaluation, irony, defence, and stereotype revision.
 
-- 构建多来源、可追溯语料：617 条清洗后的用户评论中，74 条具有中国指涉，63 条进入严格核心语料。
-- 采用“AI 初筛 + 人工抽样核验 + 错误样本回灌”的可解释工作流；研究结论以俄语原文和语境复核为准。
-- 公开版本仅提供研究设计、脱敏流程截图与聚合统计，不公开完整语料、原始评论表、账号信息或可反向定位信息。
+- Built a traceable, multi-source corpus: from 617 cleaned user reviews, 74 had a China reference and 63 entered the strict core corpus.
+- Used an interpretable workflow of AI-assisted pre-screening, human sample checks, and error-feedback refinement; conclusions were validated against Russian source texts and context.
+- The public version provides research design, anonymized workflow screenshots, and aggregate findings only. It does not disclose the full corpus, raw reviews, account information, or re-identifiable data.
 
-[查看研究项目](https://github.com/UZUMMP1/china-made-russian-discourse) · [阅读方法说明](https://github.com/UZUMMP1/china-made-russian-discourse/blob/main/docs/methodology-zh.md)
+[Project repository](https://github.com/UZUMMP1/china-made-russian-discourse) · [Methodology](https://github.com/UZUMMP1/china-made-russian-discourse/blob/main/docs/methodology-zh.md)
 
-### 03. [“我的课呢？”：研究生选课系统体验优化](https://github.com/UZUMMP1/graduate-course-selection-redesign)
+### 03. [“Where Is My Course?”: Graduate Course Selection Experience Redesign](https://github.com/UZUMMP1/graduate-course-selection-redesign)
 
-以研究生选课为高频决策场景，通过用户走访、问卷调研、教师访谈、流程梳理与标杆研究，将“选课难”拆分为可设计、可验证的产品问题。
+A UX research and service-design project that turned the broad problem of difficult graduate course selection into testable product opportunities through user interviews, surveys, faculty interviews, journey mapping, and benchmarking.
 
-- 覆盖 26 个学院、304 份有效问卷；用证据验证课程容量、信息透明度、流程弹性和国际化支持的优先级。
-- 将校外问卷扩展方案调整为“校内真实用户研究 + 优秀高校产品标杆研究”，让研究直接支撑设计决策。
-- 输出需求预测、课程动态推送、课程详情与发现、容量可视化、可恢复选课流程和多语种支持等机制方案。
+- Covered 26 schools and 304 valid questionnaires to establish the priority of course capacity, information transparency, process flexibility, and internationalization support.
+- Reframed an external survey expansion plan into research with real campus users plus product benchmarking from leading universities, so evidence directly informed design decisions.
+- Proposed mechanisms including demand forecasting, course alerts, course discovery and detail pages, capacity visibility, recoverable course-selection flows, and multilingual support.
 
-[查看项目](https://github.com/UZUMMP1/graduate-course-selection-redesign) · [阅读研究方法与边界](https://github.com/UZUMMP1/graduate-course-selection-redesign/blob/main/docs/research-method-and-boundaries.md)
+[Project repository](https://github.com/UZUMMP1/graduate-course-selection-redesign) · [Research methods and boundaries](https://github.com/UZUMMP1/graduate-course-selection-redesign/blob/main/docs/research-method-and-boundaries.md)
 
-## 能力关键词
+## Skills
 
-`电商运营` · `商业分析` · `BI Dashboard` · `指标体系设计` · `库存与补货分析` · `数据质量管理` · `AI Agent 工作流`
+`E-commerce Operations` · `Product Operations` · `Business Analytics` · `BI Dashboard` · `Metric Framework Design` · `Inventory & Replenishment Analysis` · `Data Quality Management` · `AI Agent Workflows`
 
-`Python` · `Excel` · `SQL` · `React` · `FastAPI` · `GitHub` · `俄语` · `英语`
+`Python` · `Excel` · `SQL` · `React` · `FastAPI` · `GitHub` · `Russian` · `English`
 
-## 正在补充
+## Data Notice
 
-作品集将持续增加论文研究项目与其他业务项目。每个项目均会说明问题背景、我的具体职责、方法、产出与复盘，而不只展示最终页面。
-
-## 数据说明
-
-公开仓库中的数据、截图与动图均为脱敏或虚构的演示内容；不包含真实订单、用户信息、内部链接、账号凭据或生产数据库信息。
+All public data, screenshots, and GIFs in these repositories have been anonymized or recreated for demonstration. No real orders, personal data, internal links, credentials, or production-database data are disclosed.
